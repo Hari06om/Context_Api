@@ -12,6 +12,8 @@ Currently, two official plugins are available:
 
 
 
+
+
 The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
 ## Expanding the ESLint configuration
